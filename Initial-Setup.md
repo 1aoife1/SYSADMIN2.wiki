@@ -88,29 +88,18 @@ Proper security group membership
 
 Logged into ad01-aoife using aoif-ADM instead of aoifADM
 
-aoif-ADM did not have required domain admin privileges
+aoif-ADM did not have required domain admin privileges, Kerberos authentication failed and Server Manager could not add remote servers. However, DNS and network connectivity were functioning correctly. The issue resolved by logging in with the correct domain admin account
 
-Kerberos authentication failed
+### Topics to Learn More About
 
-Server Manager could not add remote servers
+* Kerberos Authentication
 
-DNS and network connectivity were functioning correctly
+* Ticket-based authentication
 
-Issue resolved by logging in with the correct domain admin account
+* Dependency on DNS and account permissions
 
-Topics to Learn More About
-Kerberos Authentication
+* RSAT
 
-Ticket-based authentication
 
-Dependency on DNS and account permissions
+* Remote Server Management
 
-RSAT
-
-Role in remote server management
-
-Authentication and firewall requirements
-
-Remote Server Management
-
-Dependency on credentials, DNS, and group membership
