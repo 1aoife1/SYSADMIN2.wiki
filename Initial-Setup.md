@@ -43,10 +43,9 @@ DNS Server
 
 Function: Domain controller and DNS host
 
-mgmt01-aoife
+### mgmt01-aoife
 
 IP: 10.0.5.10
-
 
 Features:
 
@@ -63,7 +62,7 @@ File Services Tools
 Function: Central administrative management system
 
 
-wks01-aoife
+### wks01-aoife
 
 IP: 10.0.5.100
 
