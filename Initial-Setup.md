@@ -19,9 +19,9 @@ Authentication: Kerberos
 
 Management: Server Manager with RSAT
 
-# Systems
+### Systems
 
-fw01-aoife
+## fw01-aoife
 
 IP: 10.0.5.2
 
@@ -29,9 +29,11 @@ Role: Firewall
 
 Function: Controlled network traffic between domain systems
 
-ad01-aoife
+
+## ad01-aoife
 
 IP: 10.0.5.5
+
 
 Roles:
 
@@ -44,6 +46,7 @@ Function: Domain controller and DNS host
 mgmt01-aoife
 
 IP: 10.0.5.10
+
 
 Features:
 
@@ -59,11 +62,13 @@ File Services Tools
 
 Function: Central administrative management system
 
+
 wks01-aoife
 
 IP: 10.0.5.100
 
 Function: Domain-joined client system
+
 
 RSAT and Remote Management
 
@@ -79,7 +84,7 @@ Domain admin credentials
 
 Proper security group membership
 
-Issue Encountered (Submission Comment Explained)
+## Issue Encountered (Submission Comment Explained)
 
 Logged into ad01-aoife using aoif-ADM instead of aoifADM
 
