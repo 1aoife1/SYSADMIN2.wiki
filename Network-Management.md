@@ -156,19 +156,3 @@ This week focused on configuring and testing SNMP in a mixed Windows and Linux e
 * Packet captures clearly demonstrate SNMP weaknesses
 * Proper firewall rules and host restrictions are mandatory
 
----
-
-## Administrative Note
-
-If this GitHub repository or wiki is private, the instructor’s GitHub account has been added as a collaborator to ensure access to this journal entry.
-
----
-
-If you want, I can:
-
-* Tighten this further to **match an exact rubric**
-* Add **command output blocks**
-* Convert this to **GitHub Wiki formatting**
-* Write a **one-paragraph submission explanation**
-
-Just tell me.
