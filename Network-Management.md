@@ -17,7 +17,7 @@ This week focused on configuring and testing SNMP in a mixed Windows and Linux e
   * **Manager:** nmon01
   * **Agents:** ad01, web01
 * Communication occurs primarily over **UDP port 161**
-* SNMP queries return structured data organized by **Object Identifiers (OIDs)**
+* SNMP queries return structured data organized by **Object Identifiers **
 * SNMPv2c relies on **community strings** for authentication
 * Community strings are sent in **clear text**
 
