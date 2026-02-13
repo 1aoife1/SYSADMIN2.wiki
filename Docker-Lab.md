@@ -27,7 +27,7 @@ Elevated privileges using sudo -i
 
 Verified external connectivity (pinged champlain.edu)
 
-🔹 Docker Installation & Verification
+### Docker Installation & Verification
 
 Installed Docker (following DigitalOcean guide steps 1–3)
 
@@ -39,7 +39,7 @@ Ran docker run hello-world
 
 Explained container pull → image download → container execution → output → exit
 
-🔹 Docker Compose
+### Docker Compose
 
 Installed Docker Compose
 
@@ -59,7 +59,7 @@ Container Ubuntu version & kernel
 
 Observed shared host kernel (containers use host kernel, not their own)
 
-🔹 Docker Web Application & Networking
+### Docker Web Application & Networking
 
 Pulled and ran Python web application container
 
